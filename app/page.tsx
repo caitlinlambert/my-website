@@ -3,13 +3,13 @@ import Image from "next/image";
 export default function Home() {
   return (
     <div className="flex flex-col items-center justify-center bg-background">
-      <main className="grid md:grid-cols-2 w-full max-w-5xl items-center justify-between pt-32 pb-8 px-16 bg-background sm:items-start">
-        <div className="col-span-full pb-8 items-center gap-6 text-center">
+      <main className="md:grid md:grid-cols-2 w-full max-w-5xl items-center justify-between pt-32 pb-8 px-16 bg-background sm:items-start">
+        <div className="md:col-span-full pb-8 items-center gap-6 text-center">
           <h1 className="text-6xl md:text-7xl sm:text-center font-title leading-10 text-foreground">
             Caitlin Lambert
           </h1>
         </div>
-        <div className="col-span-1 items-center gap-6 sm:items-start sm:text-left">
+        <div className="md:col-span-1 items-center gap-6 sm:items-start sm:text-left">
           <p className="pb-4 whitespace-pre-line font-body max-w-md text-lg leading-8 text-midground dark:text-foreground">
             Hello, I’m Caitlin, and I like solving problems.
           </p>
@@ -19,6 +19,16 @@ export default function Home() {
           <p className="whitespace-pre-line font-body max-w-md text-lg leading-8 text-midground dark:text-foreground">
             I grew up in Dallas, Texas, and now live in Seattle, Washington. I attended Amherst College in Western Massachusetts and double-majored Computer Science and History. There, I learned how to learn. Outside of work, I’m learning to play hockey, watching my dog Birdie roll around in the dirt, sewing my next quilt, playing Ultimate Frisbee, and reading past my bedtime.
           </p>
+        </div>
+        <div className="flex justify-center md:col-start-2 px-8 py-4 items-center gap-6 sm:items-start">
+          <Image
+            src="/CaitlinLambertPhoto.jpg"
+            alt="Caitlin Lambert standing in front of the Holyoke Range in Amherst, Massachusetts"
+            width={2622}
+            height={3903}
+            preload={true}
+            className="max-w-xs object-scale-down"
+          />
         </div>
       </main>
       <footer className="flex flex-col gap-4 text-base items-center py-2 px-8 bg-background font-title sm:flex-row">
