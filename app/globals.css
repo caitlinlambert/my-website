@@ -13,6 +13,20 @@
   --font-title: var(--font-im-fell-english);
   --font-body: var(--font-libertinus-serif-display);
 }
+@theme {
+  --animate-typewriter: typing 3.5s steps(15) forwards;
+  --animate-blink: blink 0.75s step-end infinite;
+
+  @keyframes typing {
+    from { width: 0; }
+    to { width: 100%; }
+  }
+
+  @keyframes blink {
+    from, to { border-color: transparent; }
+    50% { border-color: currentColor; }
+  }
+}
 
 @media (prefers-color-scheme: dark) {
   :root {

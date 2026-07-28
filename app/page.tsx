@@ -4,7 +4,7 @@ export default function Home() {
   return (
     <div className="flex flex-col items-center justify-center bg-background">
       <main className="md:grid md:grid-cols-2 w-full max-w-5xl items-center justify-between pt-32 pb-8 px-16 bg-background sm:items-start">
-        <div className="md:col-span-full pb-8 items-center gap-6 text-center">
+        <div className="h-fit min-h-[100px] md:col-span-full pb-8 items-center gap-6 text-center">
           <h1 className="text-6xl md:text-7xl sm:text-center font-title leading-10 text-foreground">
             Caitlin Lambert
           </h1>
@@ -33,20 +33,24 @@ export default function Home() {
       </main>
       <footer className="flex flex-col gap-4 text-base items-center py-2 px-8 bg-background font-title sm:flex-row">
         <a
-            className="flex h-12 w-full items-center justify-center text-foreground dark:text-midground transition-colors hover:text-midground dark:hover:text-foreground md:w-[158px]"
+            className="flex items-center gap-2 justify-center text-foreground dark:text-midground transition-colors ease-in-out hover:text-midground dark:hover:text-foreground md:w-[158px]"
             href="https://www.linkedin.com/in/caitlinelambert/"
             target="_blank"
-            rel="noopener noreferrer"
           >
-            LinkedIn
+            <svg className="fill-current size-5 transition duration-200 ease-in-out hover:rotate-180" viewBox="0 0 30 30">
+              <path d="M30 15.1377H15V30H0V14.8623H15V0H30V15.1377Z" fill="currentColor"/>
+            </svg>
+            <span>LinkedIn</span>
           </a>
           <a
-            className="flex h-12 w-full items-center justify-center text-foreground dark:text-midground transition-colors hover:text-midground dark:hover:text-foreground md:w-[158px]"
+            className="flex items-center gap-2 justify-center text-foreground dark:text-midground transition-colors ease-in-out hover:text-midground dark:hover:text-foreground md:w-[158px]"
             href="https://github.com/caitlinlambert"
             target="_blank"
-            rel="noopener noreferrer"
           >
-            GitHub
+            <svg className="fill-current size-5 transition duration-200 ease-in-out hover:rotate-180" viewBox="0 0 30 30">
+              <path d="M30 15.1377H15V30H0V14.8623H15V0H30V15.1377Z" fill="currentColor"/>
+            </svg>
+            <span>GitHub</span>
           </a>
       </footer>
     </div>
