@@ -33,7 +33,7 @@ export default function Home() {
       </main>
       <footer className="flex flex-col gap-4 text-base items-center py-2 px-8 bg-background font-title sm:flex-row">
         <a
-            className="flex items-center gap-2 justify-center text-foreground dark:text-midground transition-colors ease-in-out hover:text-midground dark:hover:text-foreground md:w-[158px]"
+            className="flex items-center pb-8 gap-2 justify-center text-foreground dark:text-midground transition-colors ease-in-out hover:text-midground dark:hover:text-foreground md:w-[158px]"
             href="https://www.linkedin.com/in/caitlinelambert/"
             target="_blank"
           >
@@ -43,7 +43,7 @@ export default function Home() {
             <span>LinkedIn</span>
           </a>
           <a
-            className="flex items-center gap-2 justify-center text-foreground dark:text-midground transition-colors ease-in-out hover:text-midground dark:hover:text-foreground md:w-[158px]"
+            className="flex items-center pb-8 gap-2 justify-center text-foreground dark:text-midground transition-colors ease-in-out hover:text-midground dark:hover:text-foreground md:w-[158px]"
             href="https://github.com/caitlinlambert"
             target="_blank"
           >
