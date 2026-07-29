@@ -7,11 +7,11 @@ function Header() {
   const [showMenu, setShowMenu] = useState(false);
   const isVisible = ScrollFade();
   return (
-    <header className="flex fixed top-0 inset-0 p-8">
+    <header className="flex fixed top-0 pt-8">
       <nav className={`flex flex-col gap-2 font-title transition-transform duration-500 ease-in-out 
       ${ isVisible 
             ? 'translate-y-0' 
-            : '-translate-y-full'
+            : '-translate-y-100'
         }`}>
         <button onClick={() => setShowMenu((prev) => !prev)}>
           {!showMenu ? 
