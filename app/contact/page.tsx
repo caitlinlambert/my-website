@@ -2,6 +2,7 @@
 
 import React, { useRef } from 'react';
 import emailjs from '@emailjs/browser';
+import Header from '../header';
 
 export default function Contact() {
     const formRef = useRef({} as HTMLFormElement);
@@ -26,7 +27,9 @@ export default function Contact() {
     }
 
     return (
-        <div>
+    <div>
+        <main className="w-full items-center justify-between pt-8 pb-8 px-16 bg-background sm:items-start">
+        <Header />
             {!submitted ? (
                 <div className="flex flex-col min-h-screen justify-center items-center">
                     <h1 className="text-4xl font-title text-foreground leading-tight text-center p-4">Reach out!</h1>
@@ -56,6 +59,7 @@ export default function Contact() {
                     </div>
                 </div>
             )}
+            </main>
         </div>
     );
 }

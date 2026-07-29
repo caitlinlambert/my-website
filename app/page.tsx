@@ -1,10 +1,12 @@
 import Image from "next/image";
+import Header from "./header";
 
 export default function Home() {
   return (
     <div className="flex flex-col items-center justify-center bg-background">
-      <main className="md:grid md:grid-cols-2 w-full max-w-5xl items-center justify-between pt-32 pb-8 px-16 bg-background sm:items-start">
-        <div className="h-fit min-h-[100px] md:col-span-full pb-8 items-center gap-6 text-center">
+      <main className="md:grid md:grid-cols-2 w-full max-w-5xl items-center justify-between pt-8 pb-8 px-16 bg-background sm:items-start">
+        <Header />
+        <div className="h-fit min-h-[100px] md:col-span-full pt-30 pb-8 items-center gap-6 text-center">
           <h1 className="text-6xl md:text-7xl sm:text-center font-title leading-10 text-foreground">
             Caitlin Lambert
           </h1>
